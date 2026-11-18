@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Mesa de Ayuda TIC</title><link rel="stylesheet" href="styles.css"></head>
+<body><div id="app">
+  <header class="topbar"><div class="brand"><span class="brand-icon">✚</span><div><b>MESA DE AYUDA TIC</b><small>Soporte y servicios tecnológicos</small></div></div><div id="session"></div></header>
+  <main id="main"><section class="auth-card"><h1>Mesa de Ayuda TIC</h1><p>Inicia sesión para gestionar tus requerimientos tecnológicos.</p>
+    <div class="tabs"><button class="tab active" data-tab="login">Iniciar sesión</button><button class="tab" data-tab="register">Crear cuenta</button></div>
+    <form id="loginForm"><label>Correo electrónico<input name="email" type="email" required placeholder="usuario@empresa.com"></label><label>Contraseña<input name="password" type="password" required></label><button class="primary">Ingresar</button></form>
+    <form id="registerForm" class="hidden"><label>Nombre completo<input name="name" required></label><label>Correo electrónico<input name="email" type="email" required></label><label>Área o departamento<input name="department"></label><label>Contraseña (mínimo 6 caracteres)<input name="password" type="password" minlength="6" required></label><button class="primary">Crear cuenta</button></form>
+    <div id="authMsg" class="message"></div><p class="hint">Los usuarios se registran como solicitantes. Las cuentas TIC se crean desde la base de datos.</p>
+  </section></main>
+</div><script src="app.js"></script></body></html>
