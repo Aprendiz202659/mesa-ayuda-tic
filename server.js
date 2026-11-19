@@ -22,6 +22,8 @@ const pool = mysql.createPool({
 });
 const SECRET = process.env.JWT_SECRET || 'desarrollo_cambiar_esta_clave';
 
+console.log('DB_HOST recibido:', JSON.stringify(process.env.DB_HOST));
+
 function auth(req, res, next) {
   const token = (req.headers.authorization || '').replace('Bearer ', '');
   if (!token) return res.status(401).json({ error: 'Debes iniciar sesión.' });
