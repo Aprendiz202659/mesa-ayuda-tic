@@ -1,2 +1,7 @@
 node_modules/
 .env
+uploads/*
+!uploads/.gitkeep
+*.log
+respaldos/
+logs/
